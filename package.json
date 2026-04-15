@@ -1,0 +1,20 @@
+{
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2"
+  },
+  "name": "poo-practica7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ejemplo1-notificaciones.js",
+  "dependencies": {
+    "undici-types": "^7.19.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
